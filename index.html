@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearHealth Initiative - Know Your Health. Know Your Rights.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="#" class="logo" data-action="showSection" data-value="home">
+                <img src="/images/logo.png" alt="ClearHealth Initiative" class="logo-img" data-action="openModal" data-value="logo-modal">
+                <div class="logo-text">
+                    <span class="clear-brand">Clear</span>Health
+                    <span class="initiative">Initiative</span>
+                </div>
+            </a>
+
+            <nav class="main-nav">
+                <div class="nav-item">
+                    <a href="#" class="nav-link" data-action="showSection" data-value="home" data-i18n="nav-home">Home</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#" class="nav-link" data-action="showSection" data-value="about" data-i18n="nav-about"><span class="clear-brand">Clear</span>Mission</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#" class="nav-link" data-action="showSection" data-value="roadmap" data-i18n="nav-roadmap"><span class="clear-brand">Clear</span>Solution</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#" class="nav-link" data-action="showSection" data-value="team" data-i18n="nav-team"><span class="clear-brand">Clear</span>Team</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#" class="nav-link" data-action="showSection" data-value="programs" data-i18n="nav-programs"><span class="clear-brand">Clear</span>Programs</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#" class="btn-give" data-action="showSection" data-value="officers" data-i18n="nav-get-involved">Get Involved</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button class="lang-toggle" data-action="toggleLanguage" id="lang-btn">Español</button>
+                <button class="mobile-toggle" data-action="toggleMobileMenu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <div class="content-section active" id="home">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-pattern"></div>
+            <div class="hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <div class="circle circle-4"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <span class="plus plus-3">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 data-i18n="hero-title">Know your health.</h1>
+                    <h2 class="hero-subtitle-tagline" data-i18n="hero-tagline">Know your rights.</h2>
+                    <p data-i18n="hero-subtitle">ClearHealth Initiative empowers communities through health literacy education, helping people navigate healthcare, make informed decisions, and receive better health outcomes.</p>
+                    <p class="hero-cta-text" data-i18n="cta-title">Ready to navigate the healthcare system with confidence?</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn-primary" data-action="showSection" data-value="team" data-i18n="hero-start">Get Involved</a>
+                        <a href="#" class="btn-secondary" data-action="showSection" data-value="about" data-i18n="hero-learn">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="number">9 in 10</div>
+                        <div class="label" data-i18n="stat-struggle">adults struggle with health info</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">200K+</div>
+                        <div class="label" data-i18n="stat-deaths">annual medical error deaths</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">$20B</div>
+                        <div class="label" data-i18n="stat-cost">annual cost of low health literacy</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">30-87%</div>
+                        <div class="label" data-i18n="stat-misinformation">of health info online is inaccurate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLEAR Method Section -->
+        <section class="clear-method-section">
+            <div class="clear-method-content">
+                <h2 data-i18n="clear-method-title">The CLEAR Method</h2>
+                <p class="clear-method-subtitle" data-i18n="clear-method-subtitle">Five steps to confident healthcare communication</p>
+                <div class="clear-method-grid">
+                    <div class="clear-item">
+                        <span class="clear-letter">C</span>
+                        <span class="clear-text" data-i18n="clear-c"><strong>Communicate</strong> effectively</span>
+                    </div>
+                    <div class="clear-item">
+                        <span class="clear-letter">L</span>
+                        <span class="clear-text" data-i18n="clear-l"><strong>Listen</strong> carefully</span>
+                    </div>
+                    <div class="clear-item">
+                        <span class="clear-letter">E</span>
+                        <span class="clear-text" data-i18n="clear-e"><strong>Educate</strong> yourself</span>
+                    </div>
+                    <div class="clear-item">
+                        <span class="clear-letter">A</span>
+                        <span class="clear-text" data-i18n="clear-a"><strong>Ask</strong> questions</span>
+                    </div>
+                    <div class="clear-item">
+                        <span class="clear-letter">R</span>
+                        <span class="clear-text" data-i18n="clear-r"><strong>Repeat</strong> process</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Opportunities Section -->
+        <section class="upcoming-opportunities-section">
+            <div class="upcoming-opportunities-content">
+                <h2 data-i18n="upcoming-opportunities-title">Upcoming Opportunities</h2>
+                <div class="opportunity-card">
+                    <div class="opportunity-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <div class="opportunity-details">
+                        <h3 data-i18n="upcoming-ambassador-title">Ambassador Applications Now Open!</h3>
+                        <p data-i18n="upcoming-ambassador-desc">Join our student leadership team and make a real impact in health literacy education. Open to high school students passionate about making healthcare accessible.</p>
+                        <a href="https://forms.gle/DTD7CK8vhdUv3CSd6" target="_blank" class="btn-primary" data-i18n="apply-now">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Section -->
+    <div class="content-section" id="about">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-about">About Us</h1>
+            <p data-i18n="about-subtitle">Bridging the gap between complex medicine and everyday understanding</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <!-- Mission Section -->
+                <div class="about-card about-mission">
+                    <div class="about-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p class="about-lead">ClearHealth Initiative is a youth-led fiscally sponsored 501(c)(3) nonprofit dedicated to improving health literacy. We empower individuals, especially young people, to understand medical information, communicate with healthcare providers, and advocate for their own health.</p>
+                </div>
+
+                <!-- What is Health Literacy -->
+                <div class="content-card">
+                    <h3>What is Health Literacy?</h3>
+                    <p>Health literacy is the ability to find, understand, and use health information to make informed decisions. It includes understanding prescriptions, knowing what questions to ask at appointments, and being able to evaluate health content online.</p>
+                </div>
+
+                <!-- Why is our mission important -->
+                <div class="content-card">
+                    <h3>Why is Our Mission Important?</h3>
+                    <p>Low health literacy affects millions of people and leads to:</p>
+                    <ul class="feature-list">
+                        <li>Medication errors and missed appointments</li>
+                        <li>Poor health outcomes and delayed treatment</li>
+                        <li>Higher healthcare costs</li>
+                        <li>Vulnerability to health misinformation</li>
+                    </ul>
+                    <p style="margin-top: 15px;">By teaching people how to navigate the healthcare system, we can prevent confusion, improve communication, and ultimately save lives.</p>
+                </div>
+
+                <!-- Statistics Section -->
+                <div class="content-card">
+                    <h3>Why Health Literacy Education Is Needed</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">9 in 10</div>
+                            <div class="stat-percent">(88%)</div>
+                            <p>Adults struggle with health literacy, making it difficult to navigate prescriptions, treatment plans, and medical forms.</p>
+                            <span class="stat-source">U.S. Department of Health and Human Services</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">200,000+</div>
+                            <div class="stat-percent">deaths/year</div>
+                            <p>Medical errors are among the leading causes of death in the U.S., many stemming from miscommunication and misunderstanding.</p>
+                            <span class="stat-source">Johns Hopkins University / BMJ</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">$20B</div>
+                            <div class="stat-percent">annually</div>
+                            <p>Low health literacy costs the U.S. healthcare system due to preventable hospitalizations, medication errors, and inefficient care.</p>
+                            <span class="stat-source">National Academy of Medicine</span>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">30-87%</div>
+                            <div class="stat-percent">inaccurate</div>
+                            <p>Of health information found online is misleading or inaccurate, making it critical to teach source evaluation skills.</p>
+                            <span class="stat-source">Journal of Medical Internet Research</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CLEAR Method as Core Values -->
+                <div class="content-card">
+                    <h3>Our Approach: The CLEAR Method</h3>
+                    <p style="margin-bottom: 20px;">We teach a simple, memorable framework for navigating healthcare:</p>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <h4><span class="clear-brand">C</span>ommunicate</h4>
+                            <p>Communicate effectively with your healthcare providers to ensure your concerns are heard and understood.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4><span class="clear-brand">L</span>isten</h4>
+                            <p>Listen carefully to instructions, diagnoses, and recommendations from medical professionals.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4><span class="clear-brand">E</span>ducate</h4>
+                            <p>Educate yourself about your health conditions, treatments, and the healthcare system.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4><span class="clear-brand">A</span>sk</h4>
+                            <p>Ask questions whenever something is unclear. There are no bad questions when it comes to your health.</p>
+                        </div>
+                        <div class="value-item">
+                            <h4><span class="clear-brand">R</span>epeat</h4>
+                            <p>Repeat the process. Health literacy is an ongoing journey, not a one-time lesson.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sources -->
+                <div class="sources-box">
+                    <div class="sources-header">
+                        <svg class="sources-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        <strong>Sources</strong>
+                    </div>
+                    <ol class="sources-list">
+                        <li>
+                            <span class="source-authors">U.S. Department of Health and Human Services.</span>
+                            <em class="source-title">National Action Plan to Improve Health Literacy.</em>
+                            <span class="source-journal">Office of Disease Prevention and Health Promotion.</span>
+                        </li>
+                        <li>
+                            <span class="source-authors">Kutner M, Greenberg E, Jin Y, Paulsen C.</span>
+                            <em class="source-title">The Health Literacy of America's Adults: Results From the 2003 National Assessment of Adult Literacy.</em>
+                            <span class="source-journal">U.S. Department of Education, NCES 2006-483.</span>
+                        </li>
+                        <li>
+                            <span class="source-authors">Williams MV, et al.</span>
+                            <em class="source-title">Inadequate functional health literacy among patients at two public hospitals.</em>
+                            <span class="source-journal">JAMA. 1995;274(21):1677-82.</span>
+                            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1117251/" target="_blank" class="source-link">PMC1117251</a>
+                        </li>
+                        <li>
+                            <span class="source-authors">Santana S, et al.</span>
+                            <em class="source-title">Updating Health Literacy for Healthy People 2030.</em>
+                            <span class="source-journal">J Public Health Manag Pract. 2021.</span>
+                            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7857950/" target="_blank" class="source-link">PMC7857950</a>
+                        </li>
+                        <li>
+                            <span class="source-authors">National Network of Libraries of Medicine.</span>
+                            <em class="source-title">Introduction to Health Literacy.</em>
+                            <span class="source-journal">NNLM Public Health Resources.</span>
+                            <a href="https://www.nnlm.gov/resources/public-health-resources/intro-health-literacy" target="_blank" class="source-link">nnlm.gov</a>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Meet the Team Section -->
+    <div class="content-section" id="team">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-team">Meet the Team</h1>
+            <p data-i18n="team-subtitle">The people behind <span class="clear-brand">Clear</span>Health Initiative</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <div class="join-team-card">
+                    <div class="join-team-header">
+                        <svg class="join-team-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        <h3 data-i18n="team-join-title">Want to Join Our Team?</h3>
+                    </div>
+                    <p data-i18n="team-join-desc">We're looking for passionate individuals to help us grow.</p>
+
+                    <div class="join-team-options">
+                        <div class="join-option">
+                            <div class="join-option-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </div>
+                            <h4 data-i18n="team-become-officer">Become an Ambassador</h4>
+                            <p class="join-option-audience" data-i18n="team-for-students">For High School Students</p>
+                            <p class="join-option-desc" data-i18n="team-officer-desc">Lead initiatives, build skills, and make an impact in your community.</p>
+                            <a href="#" data-action="showSection" data-value="officers" class="btn-primary" data-i18n="learn-more">Learn More</a>
+                        </div>
+                        <div class="join-option">
+                            <div class="join-option-icon join-option-icon-alt">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </div>
+                            <h4 data-i18n="team-become-advisor">Become an Advisor</h4>
+                            <p class="join-option-audience" data-i18n="team-for-professionals">For Professionals</p>
+                            <p class="join-option-desc" data-i18n="team-advisor-desc">Mentor students and share your expertise in healthcare or law.</p>
+                            <button class="btn-secondary-light btn-coming-soon" disabled>Coming Soon</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ClearPath Section -->
+    <div class="content-section" id="roadmap">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-roadmap"><span class="clear-brand">Clear</span>Solution</h1>
+            <p data-i18n="roadmap-subtitle">Building the Future of Health Literacy and Advocacy</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <!-- Our Solution -->
+                <div class="content-card">
+                    <h3>Our Solution</h3>
+                    <p>The <span class="clear-brand">Clear</span>Health Initiative empowers young people and communities with the knowledge, confidence, and communication skills needed to navigate healthcare systems effectively.</p>
+
+                    <div class="solution-pillars">
+                        <div class="pillar">
+                            <div class="pillar-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                            </div>
+                            <h4>Health Literacy Workshops</h4>
+                            <p>Teaching individuals to understand medical information, terminology, and healthcare processes.</p>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                            </div>
+                            <h4>Science Debunked</h4>
+                            <p>Separating fact from fiction by evaluating health claims and teaching critical thinking about medical information.</p>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <h4>Real-World Applications</h4>
+                            <p>Practical skills for navigating appointments, understanding prescriptions, and advocating for your care.</p>
+                        </div>
+                        <div class="pillar">
+                            <div class="pillar-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                </svg>
+                            </div>
+                            <h4>Resource Library</h4>
+                            <p>Curated links to health information sources including CDC, NIH, and WHO.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="content-card">
+                    <h3 data-i18n="roadmap-future-title">Health Literacy and Advocacy</h3>
+                    <p class="text-muted" data-i18n="roadmap-future-desc">We are building a comprehensive learning platform with access to credible health literacy resources. Here's how our tools and content map to our mission:</p>
+
+                    <h4 data-i18n="roadmap-tools-title">Tools & Mission Alignment</h4>
+                    <div class="tools-grid">
+                        <div class="tool-card">
+                            <h5 data-i18n="tool-workshops">Health Literacy Workshops</h5>
+                            <p data-i18n="tool-workshops-desc">Empowers individuals to prepare for doctor visits and understand medical information</p>
+                        </div>
+                        <div class="tool-card">
+                            <h5 data-i18n="tool-videos">Science Simplified Videos</h5>
+                            <p data-i18n="tool-videos-desc">Makes complex health topics accessible through clear communication</p>
+                        </div>
+                        <div class="tool-card">
+                            <h5 data-i18n="tool-library">Credible Resource Library</h5>
+                            <p data-i18n="tool-library-desc">Curated links to health information sources (CDC, NIH, WHO)</p>
+                        </div>
+                        <div class="tool-card">
+                            <h5 data-i18n="tool-case-study">Study Analysis</h5>
+                            <p data-i18n="tool-case-study-desc">In-depth examination of healthcare scenarios to recognize warning signs and advocate for better care</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why This Initiative is Unique -->
+                <div class="content-card">
+                    <h3 data-i18n="unique-title">Why This Initiative is Unique</h3>
+                    <ul class="feature-list">
+                        <li data-i18n="unique-1">Focuses on prevention, not reaction</li>
+                        <li data-i18n="unique-2">Combines science literacy, communication, real-world cases, and leadership practice</li>
+                        <li data-i18n="unique-3">Fully youth-led and scalable</li>
+                        <li data-i18n="unique-4">Ethical and privacy-safe approach to patient education</li>
+                        <li data-i18n="unique-5">Equips participants with practical skills, not just theoretical knowledge</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ClearPrograms Section -->
+    <div class="content-section" id="programs">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-programs"><span class="clear-brand">Clear</span>Programs</h1>
+            <p data-i18n="programs-subtitle">Comprehensive programs empowering health literacy and advocacy</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <!-- Program 1 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-number">1</div>
+                        <h3>Health Literacy & Patient Advocacy Workshops</h3>
+                    </div>
+                    <p class="program-intro">Interactive sessions teaching real-world skills:</p>
+                    <ul class="program-list">
+                        <li>Preparing for doctor visits</li>
+                        <li>Asking informed questions</li>
+                        <li>Understanding diagnoses, prescriptions, and treatment plans</li>
+                        <li>Basics of informed consent and patient rights</li>
+                    </ul>
+                    <p class="program-desc">Scenario-based exercises give participants confidence in real-life medical situations, including analysis of anonymized real-world cases that illustrate how miscommunication can lead to preventable errors.</p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="program-card">
+                    <div class="program-header">
+                        <div class="program-number">2</div>
+                        <h3>Science Communication Initiative ("Science Simplified")</h3>
+                    </div>
+                    <p class="program-intro">Bridges complex medical concepts to everyday understanding:</p>
+                    <ul class="program-list">
+                        <li>Short, engaging videos on topics like vaccines, mental health, or common diseases</li>
+                        <li>Beginner-friendly infographics and explainers</li>
+                        <li>School and library presentations teaching students how to communicate medical concepts clearly</li>
+                    </ul>
+                    <p class="program-desc">Focuses on making healthcare knowledge clear, actionable, and accessible, helping prevent misunderstandings that contribute to errors or misdiagnoses.</p>
+                </div>
+
+                <!-- Upcoming Opportunities -->
+                <div class="content-card opportunity-card-programs">
+                    <h3>Upcoming Opportunities</h3>
+                    <p style="font-size: 1.1rem; margin-bottom: 15px;"><strong>Ambassador Applications Now Open!</strong></p>
+                    <p>Join our student leadership team and help us spread health literacy education. We're looking for passionate high school students to fill the following roles:</p>
+                    <ul class="feature-list" style="margin: 15px 0;">
+                        <li>Community Outreach Ambassador</li>
+                        <li>Media & Content Ambassador</li>
+                        <li>Digital Platform Ambassador</li>
+                        <li>Impact & Research Ambassador</li>
+                    </ul>
+                    <p style="margin-bottom: 15px;">All applicants must be under 18 years of age.</p>
+                    <a href="https://forms.gle/DTD7CK8vhdUv3CSd6" target="_blank" class="btn-primary">Apply Now</a>
+                </div>
+
+                <!-- Impact Goals -->
+                <div class="content-card">
+                    <h3>Impact Goals</h3>
+                    <div class="goals-grid">
+                        <div class="goal-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Increase patient confidence and communication skills in healthcare settings</span>
+                        </div>
+                        <div class="goal-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Improve health literacy among youth and broader communities</span>
+                        </div>
+                        <div class="goal-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Reduce preventable errors and misunderstandings in medical care</span>
+                        </div>
+                        <div class="goal-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Develop student leaders skilled in health advocacy</span>
+                        </div>
+                        <div class="goal-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Foster a culture of informed, proactive participation in healthcare</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scalability -->
+                <div class="content-card">
+                    <h3>Growth & Expansion</h3>
+                    <ul class="feature-list">
+                        <li>School and community chapters</li>
+                        <li>Digital content platforms for videos, infographics, and case studies</li>
+                        <li>Workshop toolkits and peer ambassador programs</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Get Involved - Ambassadors Section -->
+    <div class="content-section" id="officers">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-officers">Become an Ambassador</h1>
+            <p data-i18n="officers-subtitle">Join our student leadership team</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <div class="content-card">
+                    <p class="officers-intro" data-i18n="officers-intro">Join our leadership team and make a difference. These positions are open to high school students passionate about health literacy. <strong>All applicants must be under 18 years of age.</strong></p>
+
+                    <div class="officers-grid">
+                        <div class="officer-card">
+                            <div class="officer-card-header">
+                                <div class="officer-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                </div>
+                                <h4>Community Outreach Ambassador</h4>
+                            </div>
+                            <p class="officer-desc">Builds partnerships with schools, clinics, and community organizations while leading in-person events and workshops to expand access to health literacy education.</p>
+                        </div>
+
+                        <div class="officer-card">
+                            <div class="officer-card-header">
+                                <div class="officer-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4>Media & Content Ambassador</h4>
+                            </div>
+                            <p class="officer-desc">Creates engaging digital content that simplifies health information and spreads ClearHealth's mission through our social media. Manages all platform accounts and online engagement.</p>
+                        </div>
+
+                        <div class="officer-card">
+                            <div class="officer-card-header">
+                                <div class="officer-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                </div>
+                                <h4>Digital Platform Ambassador</h4>
+                            </div>
+                            <p class="officer-desc">Manages and improves the ClearHealth website to ensure resources, events, and educational materials are accessible, organized, and user-friendly.</p>
+                        </div>
+
+                        <div class="officer-card">
+                            <div class="officer-card-header">
+                                <div class="officer-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                        <polyline points="14 2 14 8 20 8"></polyline>
+                                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    </svg>
+                                </div>
+                                <h4>Impact & Research Ambassador</h4>
+                            </div>
+                            <p class="officer-desc">Leads the research and creative development of ClearHealth educational materials, transforming complex health topics into clear, engaging pamphlets, guides, and workshop resources used across all programs.</p>
+                        </div>
+                    </div>
+                    </div>
+
+                <div style="text-align: center; margin: 30px 0;">
+                    <a href="https://forms.gle/DTD7CK8vhdUv3CSd6" target="_blank" class="btn-primary" style="font-size: 1.1rem; padding: 15px 40px;">Apply Now</a>
+                </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Get Involved - Advisors Section -->
+    <div class="content-section" id="advisors">
+        <div class="page-hero">
+            <div class="page-hero-graphics">
+                <div class="circle circle-1"></div>
+                <div class="circle circle-2"></div>
+                <div class="circle circle-3"></div>
+                <span class="plus plus-1">+</span>
+                <span class="plus plus-2">+</span>
+                <div class="dots">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+            </div>
+            <h1 data-i18n="title-advisors">Become an Advisor</h1>
+            <p data-i18n="advisors-subtitle">Mentor the next generation of health advocates</p>
+        </div>
+        <section class="section">
+            <div class="section-content">
+                <div class="content-card">
+                    <p data-i18n="advisors-intro">We are seeking professionals from the medical and legal communities who are passionate about mentoring high school students and improving health literacy.</p>
+
+                    <h4 style="margin-top: 20px;" data-i18n="advisor-opportunities">Advisor Opportunities</h4>
+                    <ul style="margin-left: 20px; margin-bottom: 20px;">
+                        <li><strong data-i18n="advisor-medical">Medical Advisor</strong> - <span data-i18n="advisor-medical-desc">Healthcare professionals (doctors, nurses, pharmacists, public health experts) who can review content for accuracy and mentor students</span></li>
+                        <li><strong data-i18n="advisor-legal">Legal Advisor</strong> - <span data-i18n="advisor-legal-desc">Attorneys or legal professionals with expertise in healthcare law, patient rights, or nonprofit governance</span></li>
+                        <li><strong data-i18n="advisor-education">Education Advisor</strong> - <span data-i18n="advisor-education-desc">Teachers, counselors, or educators experienced in health education or youth development</span></li>
+                    </ul>
+
+                    <div style="margin-top: 20px; padding: 20px; background: #fff8e6; border-radius: 8px; border-left: 4px solid var(--secondary);">
+                        <h4 style="margin-bottom: 10px;" data-i18n="important-info">Important Information</h4>
+                        <ul style="margin-left: 20px; color: var(--text-gray); font-size: 0.9rem;">
+                            <li data-i18n="info-unpaid">All advisor positions are voluntary and unpaid</li>
+                            <li data-i18n="info-mentorship">Advisors work with high school students in a mentorship capacity</li>
+                            <li data-i18n="info-consent">By emailing us, you consent to <span class="clear-brand">Clear</span>Health Initiative contacting you about advisor opportunities</li>
+                            <li data-i18n="info-privacy">Your information will never be sold to third parties</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+    <!-- Logo Modal -->
+    <div class="modal-overlay" id="logo-modal">
+        <div class="logo-modal-content">
+            <button class="modal-close" data-action="closeModal" data-value="logo-modal">&times;</button>
+            <img src="/images/logo.png" alt="ClearHealth Initiative Logo" class="logo-modal-img">
+        </div>
+    </div>
+
+    <!-- Privacy Policy Modal -->
+    <div class="modal-overlay" id="privacy-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-i18n="privacy-title">Privacy Policy</h2>
+                <button class="modal-close" data-action="closeModal" data-value="privacy-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong data-i18n="privacy-effective">Effective Date:</strong> <span data-i18n="privacy-date-july">July 2026</span></p>
+                <p><strong data-i18n="privacy-updated">Last Updated:</strong> <span data-i18n="privacy-date-july">July 2026</span></p>
+
+                <h3 data-i18n="privacy-who-title">1. Who We Are</h3>
+                <p data-i18n="privacy-who-text"><span class="clear-brand">Clear</span>Health Initiative is a youth-led nonprofit dedicated to improving health literacy. We operate this website to provide educational resources about navigating healthcare systems.</p>
+
+                <h3 data-i18n="privacy-collect-title">2. Information We Collect</h3>
+                <p data-i18n="privacy-collect-browsing"><strong>Browsing this website:</strong> We do not collect personal information from visitors simply browsing our site. No account registration is required, no cookies are placed on your device, and no analytics or tracking tools are used.</p>
+                <p style="margin-top: 10px;" data-i18n="privacy-collect-apps"><strong>Ambassador Applications:</strong> If you apply to become an ambassador, you will be directed to a Google Form that collects personal information including your name, email, and other application details. This data is:</p>
+                <ul>
+                    <li data-i18n="privacy-collect-stored">Stored in Google Forms/Google Drive (governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>)</li>
+                    <li data-i18n="privacy-collect-accessed">Accessed only by ClearHealth Initiative leadership for application review</li>
+                    <li data-i18n="privacy-collect-never-sold">Never sold or shared with third parties</li>
+                </ul>
+
+                <h3 data-i18n="privacy-third-title">3. Third-Party Services</h3>
+                <p data-i18n="privacy-third-intro">Our website uses the following third-party services:</p>
+                <ul>
+                    <li data-i18n="privacy-third-fonts"><strong>Google Fonts:</strong> We use the Inter font family loaded from Google's servers. When you visit our site, your browser connects to Google to load these fonts, which may share your IP address with Google. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> for details.</li>
+                    <li data-i18n="privacy-third-forms"><strong>Google Forms:</strong> Ambassador applications are submitted through Google Forms, a third-party service.</li>
+                </ul>
+
+                <h3 data-i18n="privacy-logs-title">4. Server Logs</h3>
+                <p data-i18n="privacy-logs-text">Our web hosting provider may automatically collect standard server logs (IP address, browser type, pages visited, timestamps) for security and operational purposes. These logs are not used for tracking individual users and are retained according to our hosting provider's policies.</p>
+
+                <h3 data-i18n="privacy-children-title">5. Children's Privacy</h3>
+                <p data-i18n="privacy-children-text">While our programs serve high school students, this website does not knowingly collect personal information from anyone, including children under 13. Ambassador applications for minors require parental awareness as noted in the application process.</p>
+
+                <h3 data-i18n="privacy-rights-title">6. Your Rights</h3>
+                <p data-i18n="privacy-rights-text">Since we do not collect personal data through this website, there is no personal information to access, correct, or delete. If you have submitted an ambassador application through Google Forms and wish to request deletion of that data, please contact us.</p>
+
+                <h3 data-i18n="privacy-changes-title">7. Changes to This Policy</h3>
+                <p data-i18n="privacy-changes-text">We may update this privacy policy occasionally. Changes will be posted on this page with an updated "Last Updated" date.</p>
+
+                <h3 data-i18n="privacy-contact-title">8. Contact Us</h3>
+                <p data-i18n="privacy-contact-text">If you have questions about this Privacy Policy, contact us at:</p>
+                <p><a href="mailto:clearhealthinitiative@gmail.com">clearhealthinitiative@gmail.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service Modal -->
+    <div class="modal-overlay" id="terms-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-i18n="terms-title">Terms of Service</h2>
+                <button class="modal-close" data-action="closeModal" data-value="terms-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong data-i18n="terms-updated">Last Updated:</strong> <span data-i18n="terms-date-jan">January 2026</span></p>
+
+                <h3 data-i18n="terms-acceptance-title">1. Acceptance of Terms</h3>
+                <p data-i18n="terms-acceptance-text">By registering as a volunteer with <span class="clear-brand">Clear</span>Health Initiative, you agree to be bound by these Terms of Service and all applicable laws and regulations.</p>
+
+                <h3 data-i18n="terms-responsibilities-title">2. Volunteer Responsibilities</h3>
+                <p data-i18n="terms-responsibilities-intro">As a volunteer, you agree to:</p>
+                <ul>
+                    <li data-i18n="terms-resp-accurate">Provide accurate and truthful information</li>
+                    <li data-i18n="terms-resp-professional">Conduct yourself professionally and respectfully</li>
+                    <li data-i18n="terms-resp-confidential">Maintain confidentiality of sensitive information</li>
+                    <li data-i18n="terms-resp-policies">Follow all organizational policies and guidelines</li>
+                    <li data-i18n="terms-resp-tasks">Complete assigned tasks to the best of your ability</li>
+                </ul>
+
+                <h3 data-i18n="terms-conduct-title">3. Code of Conduct</h3>
+                <p data-i18n="terms-conduct-intro">Volunteers must:</p>
+                <ul>
+                    <li data-i18n="terms-conduct-dignity">Treat all individuals with dignity and respect</li>
+                    <li data-i18n="terms-conduct-discrimination">Refrain from discriminatory behavior</li>
+                    <li data-i18n="terms-conduct-advice">Not provide medical or legal advice</li>
+                    <li data-i18n="terms-conduct-report">Report any concerns to organization leadership</li>
+                </ul>
+
+                <h3 data-i18n="terms-ip-title">4. Intellectual Property</h3>
+                <p data-i18n="terms-ip-text">All materials created during volunteer activities belong to <span class="clear-brand">Clear</span>Health Initiative unless otherwise agreed in writing.</p>
+
+                <h3 data-i18n="terms-liability-title">5. Liability</h3>
+                <p data-i18n="terms-liability-text"><span class="clear-brand">Clear</span>Health Initiative is not liable for any injuries or damages incurred during volunteer activities. Volunteers participate at their own risk.</p>
+
+                <h3 data-i18n="terms-termination-title">6. Termination</h3>
+                <p data-i18n="terms-termination-text">Either party may terminate the volunteer relationship at any time. <span class="clear-brand">Clear</span>Health Initiative reserves the right to dismiss volunteers who violate these terms.</p>
+
+                <h3 data-i18n="terms-changes-title">7. Changes to Terms</h3>
+                <p data-i18n="terms-changes-text">We may update these terms periodically. Continued participation constitutes acceptance of any changes.</p>
+
+                <h3 data-i18n="terms-contact-title">8. Contact</h3>
+                <p data-i18n="terms-contact-text">For questions about these terms, contact us at clearhealthinitiative@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="/images/logo.png" alt="ClearHealth Initiative" class="footer-logo-img">
+                    <p data-i18n="footer-mission">Empowering confident healthcare communication through education and advocacy.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer-about">About</h4>
+                    <a href="#" data-action="showSection" data-value="about"><span class="clear-brand">Clear</span>Mission</a>
+                    <a href="#" data-action="showSection" data-value="team"><span class="clear-brand">Clear</span>Team</a>
+                    <a href="#" data-action="showSection" data-value="programs"><span class="clear-brand">Clear</span>Programs</a>
+                    <a href="#" data-action="showSection" data-value="roadmap"><span class="clear-brand">Clear</span>Solution</a>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="nav-get-involved">Get Involved</h4>
+                    <a href="#" data-action="showSection" data-value="officers" data-i18n="nav-officers">Become an Ambassador</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="mailto:clearhealthinitiative@gmail.com">clearhealthinitiative@gmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="clear-brand">Clear</span>Health Initiative is fiscally sponsored by Hack Club, a 501(c)(3) nonprofit. Registered EIN: 81-2908499. All rights reserved.</p>
+                <p class="footer-disclaimer" data-i18n="disclaimer">Disclaimer: This content is for educational purposes only and is not intended as medical, legal, or professional advice. Always consult a qualified healthcare provider for medical concerns and a licensed attorney for legal matters.</p>
+                <p class="footer-legal-links">
+                    <a href="#" data-action="openModal" data-value="privacy-modal" data-i18n="footer-privacy">Privacy Policy</a>
+                    <span class="footer-separator">|</span>
+                    <a href="#" data-action="openModal" data-value="terms-modal" data-i18n="footer-terms">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
